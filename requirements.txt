@@ -1,0 +1,9 @@
+numpy
+torch
+torchvision
+facenet-pytorch
+pillow
+matplotlib
+streamlit
+seaborn
+
